@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" >
+  <head>
+    <meta charset="utf-8"/>
+    <link rel="stylesheet" href="v.css"/>
+    <title>game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+
+  <body >
+      <main class="games">
+        <header class="top">
+          <div class="s">
+            <span class="p-1">الاعب الاول: <strong id="p1">0</strong></span>
+            <span id="VS">VS</span>
+            <span class="p-2">الاعب الثاني: <strong id="p2">0</strong></span>
+
+          </div>
+          <div class="d-d">الدور:<strong id="d">في انتضارالقرعة  </strong></div>
+        </header>
+
+        <section class="h" align="center">
+               <p  id="ht">اضغط"قرعة جديدة" لبدء الجولة</p>
+
+               <div class="b-1">
+                   <button class="button" id="b1">قرعة جديدة </button>
+               </div>    
+        
+         <div class="game">
+    <h1>إكس أوه (X / O)</h1>
+    <div class="sta" id="sta">الدور على: X</div>
+
+    <div class="b-o" id="bo" role="grid" aria-label="لوحة إكس أوه">
+      <button class="cell" data-index="0" aria-label="خانة 1">-</button>
+      <button class="cell" data-index="1" aria-label="خانة 2">-</button>
+      <button class="cell" data-index="2" aria-label="خانة 3">-</button><br>
+      <button class="cell" data-index="3" aria-label="خانة 4">-</button>
+      <button class="cell" data-index="4" aria-label="خانة 5">-</button>
+      <button class="cell" data-index="5" aria-label="خانة 6">-</button><br>
+      <button class="cell" data-index="6" aria-label="خانة 7">-</button>
+      <button class="cell" data-index="7" aria-label="خانة 8">-</button>
+      <button class="cell" data-index="8" aria-label="خانة 9">-</button>
+    </div>
+  </section>
+    <button id="reset">إعادة اللعب</button>
+        
+
+      </main>
+
+      <script src="app.js" ></script>
+  </body>
+</html>
